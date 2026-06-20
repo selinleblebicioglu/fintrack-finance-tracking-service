@@ -1,2 +1,5 @@
-# fintrack-finance-tracking-service
-A personal finance tracking application for managing income, expenses, budgets, and investments.
+# FinTrack
+
+FinTrack is a personal finance tracking application for managing income, expenses, budgets, and investments.
+
+> This project is currently under development.
